@@ -1,0 +1,28 @@
+name: ne_wf_env
+channels:
+- conda-forge
+dependencies:
+- python
+- ipython=9.6.0
+- jupyter
+- jupyterlab
+- notebook
+- ipykernel=7.0.1
+- pandas=2.3.3
+- geopandas=1.1.1
+- matplotlib=3.10.7
+- gdal=3.10.3
+- fiona=1.10.1
+- shapely=2.1.2
+- rasterio=1.4.3
+- pyproj
+- netcdf4
+- rtree=1.4.1
+- pyshp=3.0.2
+- pytest
+- pyyaml
+- numpydoc
+- pip
+- pip:
+  - flopy==3.9.5
+  - gis-utils==0.3.6
